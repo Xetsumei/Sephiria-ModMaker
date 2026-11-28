@@ -1,5 +1,15 @@
 ﻿# Sephiria ModMaker — Update history
 
+## 2.5.41 — 2026-11-29
+
+- Checked the runtime against Sephiria 1.1.4.
+- Fixed random item grant effects giving Advanced artifacts whose combo requirement was not met.
+- Fixed the Rarity manager rolling a rarity that only had Advanced artifacts left, leaving a reward slot empty.
+- Fixed fewer than three Miracles being offered when many Miracles were banned with Vanilla ban.
+- Motion speed now also applies to weapons that use their own weapon animation.
+
+After updating the editor, update the bundled runtime to **2.5.41** too. Before publishing Workshop mods, make sure the subscribed runtime has been updated to 2.5.41.
+
 ## 2.5.40 — 2026-11-08
 
 - Added **Russian, Polish and Spanish** to the editor UI. Select a language in Preferences.
