@@ -589,7 +589,7 @@ Your work is kept and you can continue. Details are written to `%TEMP%\modmaker_
 * Features marked as still in development have not finished in-game verification.
 * Building custom scripts needs the .NET SDK, and a game update may require rebuilding.
 * There is no automatic substitution such as `{VALUE}` in effect text. Write the numbers yourself.
-* Content IDs are written into save data. Item, weapon and magic numbers are fixed automatically and removed numbers stay reserved. Keep your mod ID and the game's `id-map.json`.
+* Content IDs are written into save data. Item, weapon and magic numbers are fixed automatically and removed numbers stay reserved. Keep your mod ID.
 
 ---
 

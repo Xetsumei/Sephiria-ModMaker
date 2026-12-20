@@ -1,10 +1,10 @@
 {
   "format": 1,
-  "version": "2.5.41",
-  "zipName": "SephiriaModMaker-2.5.41.zip",
-  "sha256": "d9c2be235744f2c9d4ec98695d3bc96c57687bb996f03c277a2c882c05f2d143",
-  "bytes": 31198181,
+  "version": "2.5.42",
+  "zipName": "SephiriaModMaker-2.5.42.zip",
+  "sha256": "0944f8cf13bd82fc3a206ee66eddf565f753deefb92a17598552e4608d1b288b",
+  "bytes": 31206659,
   "minimumDotnet": "10.0.0",
-  "notesUrl": "https://github.com/Xetsumei/Sephiria-ModMaker/releases/tag/2.5.41",
-  "signature": "TD+S5NW6QFQd5MPtMIaXLxMhapbD6bi6c7wuX2AwTg60va5bFWMzWm7wlBniMMXgWxFjgi04JV/OZQ6j1nEj9Q=="
+  "notesUrl": "https://github.com/Xetsumei/Sephiria-ModMaker/releases/tag/2.5.42",
+  "signature": "tcD2RSF1MEF6KZT/agTx4r/XkL9vVhqsMEXTPqukjydWlm9bpoPELZ/8BEfcYrgHfJy+zT2N3+Fob6Y0eRIo0Q=="
 }

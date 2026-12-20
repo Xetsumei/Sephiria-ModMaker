@@ -1,5 +1,14 @@
 ﻿# Sephiria ModMaker — Update history
 
+## 2.5.42 — 2026-12-20
+
+- Fixed players who subscribed to the same Workshop mods being unable to join each other because their session keys differed.
+- Item, weapon and magic numbers are now decided only by the enabled mods. A mod whose numbers had been shifted before changes numbers once, so its items may appear different in a save in progress.
+- Added *Include files that subscribers can translate* to Workshop info. When enabled, translation files for each language and a guide are added to the Workshop package.
+- Fields left empty in a translation file now show the original text. Rarity names are included in translation files too.
+
+After updating the editor, update the bundled runtime to **2.5.42** too. Before publishing Workshop mods, make sure the subscribed runtime has been updated to 2.5.42. In co-op, everyone needs 2.5.42.
+
 ## 2.5.41 — 2026-11-29
 
 - Checked the runtime against Sephiria 1.1.4.

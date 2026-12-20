@@ -1,13 +1,13 @@
 {
     "format":  1,
     "kind":  "runtime",
-    "version":  "2.5.41",
-    "createdUtc":  "2026-11-28T21:29:06.7917450Z",
+    "version":  "2.5.42",
+    "createdUtc":  "2026-12-20T10:09:45.2609397Z",
     "files":  {
                   "0Harmony.dll":  "7b9e756306fa3d7620e02a857c8927a6ab04973f9bd8a77d3866700a6deac55c",
                   "LICENSE":  "1ae9f52bd21f6e2693f6b9f666cadd2ef6c88e12311e46e5fad86f9e94f731de",
-                  "metadata.json":  "997dac12b683d1c0c26c0d59277c83264cae1596ad2387f7795ddcc4b8429dc8",
-                  "ModMakerRuntime.dll":  "0121b6df2d2692a97a9770de157f57f08c49e3be2f994a86e7974be1c5a4dbff",
+                  "metadata.json":  "6747f770df89bd12731433d4925082c906ccb88d08da3a4599848213cc6560a2",
+                  "ModMakerRuntime.dll":  "2b8484979a2412e230d179087d74b1c891090d3d920a6caa95a8c45690cb02fa",
                   "THIRD_PARTY_NOTICES.md":  "4763e926e6c236444048001bbe3f7c29224f5502056779db20c8bdd1be7531bc"
               }
 }
